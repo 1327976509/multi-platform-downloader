@@ -1,0 +1,8 @@
+第三方代码及组件
+
+engines/douyin/abogus.py 保留原始作者、项目地址和许可声明。本次分发移除了独立演示请求。
+原始代码来源 https://github.com/JoeanAmier/TikTokDownloader （GNU GPL v3）
+修改来源 https://github.com/Evil0ctal/Douyin_TikTok_Download_API （Apache License 2.0）
+许可文本见 licenses/GPL-3.0.txt 与 licenses/Apache-2.0.txt。
+
+Python、各依赖包及 FFmpeg 分别沿用各自许可。FFmpeg 项目网址为 https://ffmpeg.org/ 。
